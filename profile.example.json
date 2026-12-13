@@ -1,0 +1,38 @@
+{
+  "name": "Your Name",
+  "contact": [
+    "+91 90000 00000",
+    "you@example.com",
+    "github.com/your-handle"
+  ],
+  "summary": "Two lines about your stack and what you build.",
+  "education": [
+    {
+      "school": "Your College",
+      "degree": "B.Tech in Computer Science",
+      "dates": "2022 - 2026",
+      "cgpa": "8.0"
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "Java",
+      "SQL"
+    ],
+    "Backend": [
+      "Spring Boot",
+      "REST APIs"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Project One - Short description",
+      "tech": "Java, Spring Boot",
+      "bullets": [
+        "Built a REST API that does one clear thing."
+      ],
+      "links": []
+    }
+  ],
+  "achievements": []
+}

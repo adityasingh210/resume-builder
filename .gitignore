@@ -1,0 +1,5 @@
+out/
+__pycache__/
+.env
+profile.json
+profile.backup.json
